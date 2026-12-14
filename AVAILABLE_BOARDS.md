@@ -4,7 +4,7 @@
 
 ## RP2040
 
-Based on release version `6.4.0`
+Based on release version `6.5.0`
 
 | Board Name | Board ID |
 | --- | --- |
@@ -24,6 +24,7 @@ Based on release version `6.4.0`
 | Adafruit Fruit Jam RP2350 | `adafruit_fruitjam` |
 | Adafruit ItsyBitsy RP2040 | `adafruit_itsybitsy` |
 | Adafruit KB2040 | `adafruit_kb2040` |
+| Adafruit Light Path Menorah | `adafruit_light_path_menorah` |
 | Adafruit MacroPad RP2040 | `adafruit_macropad2040` |
 | Adafruit Metro RP2040 | `adafruit_metro` |
 | Adafruit Metro RP2350 | `adafruit_metro_rp2350` |
@@ -136,6 +137,7 @@ Based on release version `6.4.0`
 | SparkFun Thing Plus RP2350 | `sparkfun_thingplusrp2350` |
 | SparkFun XRP Controller | `sparkfun_xrp_controller` |
 | SparkFun XRP Controller (Beta) | `sparkfun_xrp_controller_beta` |
+| UNIT Electronics Pulsar RP2350A Sense | `unit_pulsar_rp2350a` |
 | uPesy RP2040 DevKit | `upesy_rp2040_devkit` |
 | VCC-GND YD RP2040 | `vccgnd_yd_rp2040` |
 | Vicharak Shrike-Lite | `vicharak_shrike-lite` |
